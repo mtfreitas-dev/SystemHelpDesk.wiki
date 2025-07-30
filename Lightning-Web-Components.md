@@ -45,20 +45,17 @@ pause = true | Retomar atendimento | pause = false | Pause SLA
 
 * A atualização do SLA exige que o usuário tenha permissão para editar o registro Case.
 ---
+##📷 Visualização
+
+<img width="958" height="272" alt="image" src="https://github.com/user-attachments/assets/2d092de6-3edb-4e0e-a0f8-45ffe4f6908a" />
+<img width="968" height="275" alt="image" src="https://github.com/user-attachments/assets/a2c552ec-7ab9-4527-9e8b-73367cd129f0" />
+---
 
 ### 📡 Fontes de Dados  
 
 #### Wire:
 ```js
 @wire(getRecord, { recordId: '$recordId', fields: [...] }){}
-
----
-##📷 Visualização
-
-<img width="958" height="272" alt="image" src="https://github.com/user-attachments/assets/2d092de6-3edb-4e0e-a0f8-45ffe4f6908a" />
-<img width="968" height="275" alt="image" src="https://github.com/user-attachments/assets/a2c552ec-7ab9-4527-9e8b-73367cd129f0" />
-
-
 
 ---
 ## 🎯 createCase
