@@ -29,7 +29,7 @@ Bem-vindo à Wiki oficial do projeto **System HelpDesk**! Aqui você encontrará
 
 ## 🧠 Regras de Negócio
 
-*Em breve* — Página dedicada à descrição detalhada das regras aplicadas via Apex, validation rules e processos automáticos.
+-  [⚙️ Classes Apex (Lógica de Negócio)](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Apex-logic-classes)
 
 ---
 
