@@ -34,6 +34,8 @@ Exibe visualmente o tempo restante de SLA de um chamado por meio de uma barra de
 ```js
 @wire(getRecord, { recordId: '$recordId', fields: [...] })
 
+--- 
+
 ### 🔁 Fluxo de Estados
 
 <html>
@@ -56,4 +58,6 @@ pause = true | Retomar atendimento | pause = false | Pause SLA
 * Não há cache de dados, todas as interações disparam leitura e escrita em tempo real.
 
 * A atualização do SLA exige que o usuário tenha permissão para editar o registro Case.
+
+
 
