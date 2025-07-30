@@ -4,7 +4,7 @@ Esta seção documenta os componentes LWC personalizados desenvolvidos para o pr
 
 ---
 
-## 🎯 viewerSla
+# 🎯 viewerSla
 
 ### 📌 Propósito  
 Exibe visualmente o tempo restante de SLA de um chamado por meio de uma barra de progresso dinâmica.
@@ -59,7 +59,7 @@ pause = true | Retomar atendimento | pause = false | Pause SLA
 ```js
 @wire(getRecord, { recordId: '$recordId', fields: [...] }){}
 ```
-## 🎯 createCase
+# 🎯 createCase
 
 ### 📌 Propósito
 Permite que os usuários criem novos registros de chamados (Case) diretamente pela interface do Salesforce, com campos customizados e validações básicas.
@@ -88,6 +88,8 @@ Erro no envio | Resposta de erro do Apex | Mensagem de erro exibida | Criar Cham
 
 ### 📷 Visualização
 
+<img width="964" height="703" alt="image" src="https://github.com/user-attachments/assets/d1a09750-a9e0-4c61-853e-6b313ffb775f" />
+
 
 ### 📡 Fontes de Dados
 
@@ -104,7 +106,7 @@ public static Case createCase(String subject, String description, ...) {
 
 ---
 
-## 🎯 editCase
+# 🎯 editCase
 
 ### 📌 Propósito  
 Permite consultar e editar registros existentes do objeto `Case` com base no número do chamado, oferecendo uma interface para pesquisa, visualização e atualização dos dados.
@@ -156,6 +158,22 @@ Clicar "New Search" | Reinicia o processo | Formulário de busca limpo | Search 
 
 ---
 
+## 📷 Visualização
+
+## Pesquisa de Caso
+
+<img width="975" height="228" alt="image" src="https://github.com/user-attachments/assets/3349c21a-1f43-4db6-b792-e09b1177c860" />
+
+## Visualização de dados do caso
+
+<img width="952" height="459" alt="image" src="https://github.com/user-attachments/assets/1f61d20e-e7e2-4068-b168-ebbfbe4fcaba" />
+
+## Edição de caso
+
+<img width="953" height="501" alt="image" src="https://github.com/user-attachments/assets/f6b389d6-9be8-4456-ad0c-206e4930b2d6" />
+
+
+
 ### 📡 Fontes de Dados  
 
 #### Apex:
@@ -169,6 +187,9 @@ public static List<Case> getCasesInfo(String caseNumber) {
 public static void updateCase(Case caseObj) {
     // Atualiza o registro de Case com os dados informados
 }
+
+```
+
 
 
 
