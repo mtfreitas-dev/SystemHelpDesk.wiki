@@ -19,6 +19,17 @@ Esta página documenta as classes de teste utilizadas no projeto System HelpDesk
 
 ## 📆 Classes Criadas
 
+| Classe de Teste           | Objetivo                                                               |
+| ------------------------- | ---------------------------------------------------------------------- |
+| `testCalcSla`             | Testa o cálculo de SLA e valida campos obrigatórios.                   |
+| `testCaseControl`         | Garante o funcionamento do controller de criação e edição de chamados. |
+| `testCaseTrigger`         | Verifica o comportamento da trigger ao inserir e atualizar casos.      |
+| `testAccountTrigger`      | Testa a trigger de Account com foco na validação de CNPJ.              |
+| `testContactTrigger`      | Testa validação de e-mails e comportamento da trigger de Contact.      |
+| `testQueueable`           | Testa o processamento assíncrono com lógica Queueable.                 |
+| `testScheduableSlaUpdate` | Testa a execução e os efeitos do agendamento com Schedulable.          |
+
+
 
 ## 📊 Exemplo de Estrutura de Teste
 
