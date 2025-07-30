@@ -59,4 +59,57 @@ pause = true | Retomar atendimento | pause = false | Pause SLA
 ```js
 @wire(getRecord, { recordId: '$recordId', fields: [...] }){}
 ```
-### 🎯 createCase
+## 🎯 createCase
+
+### 📌 Propósito
+Permite que os usuários criem novos registros de chamados (Case) diretamente pela interface do Salesforce, com campos customizados e validações básicas.
+
+### 🛠️ Funcionalidades
+- Formulário dinâmico para abertura de chamados.
+- Validação obrigatória de campos antes do envio.
+- Criação automática do registro Case via Apex.
+- Feedback visual após a criação (mensagem de sucesso ou erro).
+
+### 🧩 API Pública (@api) - O componente não utiliza nenhuma @api
+
+### 🔁 Fluxo de Ações
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Ação do Usuário | Resultado Esperado
+-- | --
+Preenche os campos obrigatórios | Campos são validados localmente
+Clica em "Criar Chamado" | Apex é chamado para criar o registro
+Criação bem-sucedida | Mensagem de sucesso é exibida
+Erro ao criar chamado | Mensagem de erro é exibida ao usuário
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+### 🚫 Limitações Conhecidas
+- Os campos visíveis estão fixos no código; não há flexibilidade via metadata.
+- Não possui tratamento para anexos ou relacionamentos complexos (ex: contatos).
+- Depende de permissões para criação de registros do objeto Case.
+
+### 📷 Visualização
+
+
+### 📡 Fontes de Dados
+
+Apex:
+
+```js
+
+@AuraEnabled
+public static Case createCase(String subject, String description, ...) {
+    // Lógica de criação do Case
+}
+
+```
+
+
+
+
+
