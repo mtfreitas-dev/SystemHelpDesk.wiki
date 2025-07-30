@@ -31,18 +31,11 @@ Exibe visualmente o tempo restante de SLA de um chamado por meio de uma barra de
 
 ### 🔁 Fluxo de Estados
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
 Estado Inicial | Ação | Novo Estado | Botão Exibido
 -- | -- | -- | --
 check = false | Iniciar atendimento | check = true | Pause SLA
 pause = false | Pausar atendimento | pause = true | Resume Service
 pause = true | Retomar atendimento | pause = false | Pause SLA
-
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 ### 🚫 Limitações Conhecidas
 
