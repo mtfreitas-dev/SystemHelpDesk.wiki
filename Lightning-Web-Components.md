@@ -33,3 +33,27 @@ Exibe visualmente o tempo restante de SLA de um chamado por meio de uma barra de
 #### Wire:
 ```js
 @wire(getRecord, { recordId: '$recordId', fields: [...] })
+
+### 🔁 Fluxo de Estados
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Estado Inicial | Ação | Novo Estado | Botão Exibido
+-- | -- | -- | --
+check = false | Iniciar atendimento | check = true | Pause SLA
+pause = false | Pausar atendimento | pause = true | Resume Service
+pause = true | Retomar atendimento | pause = false | Pause SLA
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+### 🚫 Limitações Conhecidas
+
+* O componente depende dos campos personalizados Sla__c, StartService__c, Pause__c, DatePause__c, DateUnpause__c.
+
+* Não há cache de dados, todas as interações disparam leitura e escrita em tempo real.
+
+* A atualização do SLA exige que o usuário tenha permissão para editar o registro Case.
+
