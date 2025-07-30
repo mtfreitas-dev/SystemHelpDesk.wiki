@@ -6,7 +6,7 @@ Esta página documenta a criação do aplicativo personalizado Help Desk Portal 
 
 ## 📌 Propósito
 
-O aplicativo foi criado com o objetivo de centralizar as funcionalidades do sistema de chamados em um único ambiente, permitindo fácil acesso a dashboards, registros e ferramentas essenciais.
+O aplicativo foi criado com o objetivo de centralizar as funcionalidades do sistema de chamados em um único ambiente, permitindo fácil acesso a dashboards e registros.
 
 ## 🛠️ Configurações
 
