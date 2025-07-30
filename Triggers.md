@@ -17,11 +17,39 @@ As triggers têm como propósito:
 
 ## ⚙️ Triggers Implementadas
 
-| Trigger            | Evento(s)                              | Função                                                                 |
-|--------------------|-----------------------------------------|------------------------------------------------------------------------|
-| `CaseTrigger`       | `before insert`, `before update`       | Calcula valores de SLA, valida campos obrigatórios e controla flags de atendimento. |
-| `AccountTrigger`    | `before insert`, `before update`       | Valida o CNPJ da conta, impedindo valores inválidos.                   |
-| `ContactTrigger`    | `before insert`, `before update`       | Valida o formato dos e-mails de contato, impedindo duplicidade ou erro. |
+📌 CaseTrigger
+
+Eventos: before insert, before update
+
+Funções executadas:
+
+Validação de campos obrigatórios: Garante que os campos essenciais estejam preenchidos, como Subject, Status e Origin.
+
+Cálculo de SLA inicial: Ao criar um chamado (before insert), define o valor inicial de SLA com base em lógica de prioridade e data de criação.
+
+Controle de atualização de SLA: Impede atualizações manuais indevidas no campo Sla__c, mantendo consistência com os cálculos automáticos.
+
+Gerenciamento de estados de atendimento: Atualiza flags como StartService__c, Pause__c e datas relacionadas, conforme o andamento do atendimento.
+
+📌 AccountTrigger
+
+Evento: before insert, before update
+
+Funções executadas:
+
+Validação de CNPJ: Verifica se o CNPJ informado está no formato correto e é válido, evitando cadastros duplicados ou inválidos.
+
+Padronização de dados: Converte o CNPJ para um formato uniforme (ex: sem pontos ou traços) antes do salvamento.
+
+📌 ContactTrigger
+
+Evento: before insert, before update
+
+Funções executadas:
+
+Validação de e-mail: Verifica se o e-mail inserido está em formato válido e não contém domínios restritos.
+
+Preenchimento automático de campos auxiliares: Com base no e-mail ou nome, pode preencher campos como AccountId de forma automática.
 
 ---
 
