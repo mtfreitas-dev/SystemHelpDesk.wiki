@@ -26,13 +26,6 @@ Exibe visualmente o tempo restante de SLA de um chamado por meio de uma barra de
 |------------|----------|-------------------------------------------|
 | `recordId` | `String` | Id do registro de `Case` utilizado no LWC |
 
----
-
-### 📡 Fontes de Dados  
-
-#### Wire:
-```js
-@wire(getRecord, { recordId: '$recordId', fields: [...] })
 
 --- 
 
@@ -58,6 +51,15 @@ pause = true | Retomar atendimento | pause = false | Pause SLA
 * Não há cache de dados, todas as interações disparam leitura e escrita em tempo real.
 
 * A atualização do SLA exige que o usuário tenha permissão para editar o registro Case.
+---
+
+### 📡 Fontes de Dados  
+
+#### Wire:
+```js
+@wire(getRecord, { recordId: '$recordId', fields: [...] })
+
+
 
 
 
