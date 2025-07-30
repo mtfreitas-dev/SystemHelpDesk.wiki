@@ -3,6 +3,7 @@
 Esta página documenta a criação do aplicativo personalizado Help Desk Portal dentro da plataforma Salesforce, bem como as páginas Lightning criadas para proporcionar uma experiência intuitiva e funcional aos usuários no atendimento de chamados (Cases).
 
 # 🧩 Aplicativo: Help Desk Portal
+<img width="1917" height="836" alt="image" src="https://github.com/user-attachments/assets/90c9e57d-fb1e-42fd-9a73-207b084db185" />
 
 ## 📌 Propósito
 
@@ -20,6 +21,8 @@ O aplicativo foi criado com o objetivo de centralizar as funcionalidades do sist
 # 📄 Páginas Lightning Criadas
 
 ## 🏠 Página Home
+<img width="1902" height="909" alt="image" src="https://github.com/user-attachments/assets/c03e2095-e2ba-404e-a7f3-262967fae9bf" />
+
 
 ## 🎯 Objetivo
 
