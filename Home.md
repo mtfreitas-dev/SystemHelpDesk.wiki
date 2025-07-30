@@ -43,3 +43,9 @@ Bem-vindo à Wiki oficial do projeto **System HelpDesk**! Aqui você encontrará
   - Aplicativo personalizado com navegação centralizada.
   - Contém páginas Lightning com dashboard e componentes LWC como `createCase` e `viewerSla`.
 
+## 🌐 Web-to-Case
+
+- [Integração com Formulários Externos](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Web-To-Case)
+  - Automatiza a criação de registros `Case` a partir de envios externos.
+  - Integra-se com triggers, classes Apex e fluxos para processar os dados recebidos.
+
