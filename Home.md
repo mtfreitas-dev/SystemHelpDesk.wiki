@@ -27,9 +27,12 @@ Bem-vindo à Wiki oficial do projeto **System HelpDesk**! Aqui você encontrará
 
 ---
 
-## 🧠 Regras de Negócio
+## ⚙️ Classes Apex (Lógica de Negócio)
 
--  [⚙️ Classes Apex (Lógica de Negócio)](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Apex-logic-classes)
+- [Classes de Lógica de Negócio](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Apex-logic-classes)
+  - `CaseControl`, `CalcSLA`, `UpdateSLAScheduler`
+  - Implementam regras de negócio, controle de SLA e execuções assíncronas.
+
 
 ---
 
