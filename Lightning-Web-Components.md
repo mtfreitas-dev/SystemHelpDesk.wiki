@@ -13,11 +13,12 @@ Barra de progresso que muda de cor conforme o tempo restante:
 
 Verde: SLA dentro do prazo.
 
-Laranja: SLA próximo do vencimento.
+Amarelo: SLA próximo do vencimento.
 
 Vermelho: SLA vencido.
 
 Calcula dinamicamente o percentual restante de SLA com base no campo personalizado Sla__c.
 
-![Visualizador de SLA](https://prnt.sc/3QPwys1781JD)
+
+<img width="970" height="271" alt="image" src="https://github.com/user-attachments/assets/1e65554e-94e4-4cf9-8594-50eef6d596ff" />
 
