@@ -57,6 +57,7 @@ pause = true | Retomar atendimento | pause = false | Pause SLA
 ```js
 @wire(getRecord, { recordId: '$recordId', fields: [...] }){}
 
+```js
 ---
 ## 🎯 createCase
 
