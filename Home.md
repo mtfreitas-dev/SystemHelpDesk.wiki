@@ -45,7 +45,7 @@ Bem-vindo à Wiki oficial do projeto **System HelpDesk**! Aqui você encontrará
 
 ## 🌐 Web-to-Case
 
-- [Integração com Formulários Externos](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Web-To-Case)
+- [Integração com Formulários Externos](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Web%E2%80%90to%E2%80%90Case)
   - Automatiza a criação de registros `Case` a partir de envios externos.
   - Integra-se com triggers, classes Apex e fluxos para processar os dados recebidos.
 
