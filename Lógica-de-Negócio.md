@@ -12,9 +12,10 @@ Classe responsável por controlar as operações CRUD no objeto Case e expor mé
 
 * Atualizar status (updateCaseStatus****): Controla o fluxo de atendimento, incluindo início do SLA, pausas e retomadas, manipulando os campos personalizados:
 
-- StartService__c
-- Pause__c
-- DatePause__c
-- DateUnpause__c
+* * StartService__c
+* * Pause__c
+* * DatePause__c
+* * DateUnpause__c
 
-* Buscar detalhes (getCaseData****): Retorna os dados detalhados de um chamado para exibição em LWC.
+
+* Buscar detalhes (getCaseData****): Retorna os dados detalhados de um chamado para exibição em LWC.> 
