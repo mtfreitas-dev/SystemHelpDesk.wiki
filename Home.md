@@ -11,9 +11,9 @@ Bem-vindo à Wiki oficial do projeto **System HelpDesk**! Aqui você encontrará
 
 ---
 
-## 🧪 Testes Apex
+## 🧪 Classes de Teste
 
-- [Classes de Teste](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Apex-test-classes)
+- [Classes de Teste](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Classes-de-Teste)
   - Testam 100% das regras de negócio.
   - Utilizam dados mockados e reais (`seeAllData`).
 
