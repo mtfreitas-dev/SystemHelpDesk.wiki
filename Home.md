@@ -38,7 +38,7 @@ Bem-vindo à Wiki oficial do projeto **System HelpDesk**! Aqui você encontrará
 
 ## 🧭 Aplicativo Lightning
 
-- [Help Desk Portal](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Lightning-App-and-pages)
+- [Help Desk Portal](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Aplicativo-Lightning)
   - Aplicativo personalizado com navegação centralizada.
   - Contém páginas Lightning com dashboard e componentes LWC como `createCase` e `viewerSla`.
 
