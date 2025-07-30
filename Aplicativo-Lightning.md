@@ -31,7 +31,7 @@ Proporcionar uma visão geral dos chamados e acesso rápido às ferramentas prin
 * LWC createCase: Componente que permite abrir novos chamados diretamente da página inicial.
 * LWC viewerSla: Exibe SLA dos chamados mais recentes para acompanhamento imediato.
 
-## Página de Visualização de Case
+## 📋 Página de Visualização de Case
 
 ## 🎯 Objetivo
 
