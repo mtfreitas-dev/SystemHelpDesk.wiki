@@ -40,12 +40,3 @@ Bem-vindo à Wiki oficial do projeto **System HelpDesk**! Aqui você encontrará
 
 *Em breve* — Configurações utilizadas como metadados para parametrizar funcionalidades do sistema.
 
----
-
-## 📈 Dashboards e Relatórios
-
-*Em breve* — Lista de dashboards personalizados incluídos no aplicativo, visões gerenciais e relatórios prontos.
-
----
-
-Para contribuir com a documentação, edite ou crie uma nova página nesta Wiki!
