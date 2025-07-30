@@ -48,8 +48,11 @@ pause = true | Retomar atendimento | pause = false | Pause SLA
 
 ## 📷 Visualização
 
+## Barra de progresso
 <img width="958" height="272" alt="image" src="https://github.com/user-attachments/assets/2d092de6-3edb-4e0e-a0f8-45ffe4f6908a" />
-<img width="968" height="275" alt="image" src="https://github.com/user-attachments/assets/a2c552ec-7ab9-4527-9e8b-73367cd129f0" />
+
+## Chamado em pausa
+<img width="949" height="206" alt="image" src="https://github.com/user-attachments/assets/cb1e5a80-2269-4db3-b8ac-b57441095ab0" />
 
 ---
 
@@ -88,6 +91,7 @@ Erro no envio | Resposta de erro do Apex | Mensagem de erro exibida | Criar Cham
 
 ### 📷 Visualização
 
+## Criação de novo ticket
 <img width="964" height="703" alt="image" src="https://github.com/user-attachments/assets/d1a09750-a9e0-4c61-853e-6b313ffb775f" />
 
 
