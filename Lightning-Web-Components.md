@@ -74,19 +74,12 @@ Permite que os usuários criem novos registros de chamados (Case) diretamente pe
 
 ### 🔁 Fluxo de Ações
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Ação do Usuário | Resultado Esperado
--- | --
-Preenche os campos obrigatórios | Campos são validados localmente
-Clica em "Criar Chamado" | Apex é chamado para criar o registro
-Criação bem-sucedida | Mensagem de sucesso é exibida
-Erro ao criar chamado | Mensagem de erro é exibida ao usuário
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+Estado Inicial | Ação | Novo Estado | Botão Exibido  
+-- | -- | -- | --  
+Formulário vazio | Usuário preenche os campos obrigatórios | Campos validados localmente | Criar Chamado  
+Campos válidos | Clicar em "Criar Chamado" | Requisição enviada ao Apex | Criar Chamado  
+Envio bem-sucedido | Resposta de sucesso do Apex | Formulário limpo + feedback visual | —  
+Erro no envio | Resposta de erro do Apex | Mensagem de erro exibida | Criar Chamado
 
 ### 🚫 Limitações Conhecidas
 - Os campos visíveis estão fixos no código; não há flexibilidade via metadata.
