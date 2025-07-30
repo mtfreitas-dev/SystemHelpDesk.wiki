@@ -36,7 +36,9 @@ Bem-vindo à Wiki oficial do projeto **System HelpDesk**! Aqui você encontrará
 
 ---
 
-## 🔧 Configurações Customizadas
+## 🧭 Aplicativo Lightning
 
-*Em breve* — Configurações utilizadas como metadados para parametrizar funcionalidades do sistema.
+- [Help Desk Portal](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Lightning-App-and-pages)
+  - Aplicativo personalizado com navegação centralizada.
+  - Contém páginas Lightning com dashboard e componentes LWC como `createCase` e `viewerSla`.
 
