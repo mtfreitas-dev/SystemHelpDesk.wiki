@@ -1,4 +1,4 @@
-# 🔁 Triggers Apex
+# 🔁 Apex Triggers
 
 Esta página documenta as **triggers Apex** criadas no projeto **System HelpDesk**. Elas atuam diretamente nos objetos padrão e personalizados da Salesforce, garantindo a execução de regras de negócio automaticamente em resposta a eventos como inserção, atualização ou exclusão de registros.
 
