@@ -102,6 +102,75 @@ public static Case createCase(String subject, String description, ...) {
 
 ```
 
+---
+
+## 🎯 editCase
+
+### 📌 Propósito  
+Permite consultar e editar registros existentes do objeto `Case` com base no número do chamado, oferecendo uma interface para pesquisa, visualização e atualização dos dados.
+
+---
+
+### 🛠️ Funcionalidades  
+- Busca por registros `Case` com base no `CaseNumber` digitado.
+- Exibição dos dados do chamado recuperado.
+- Edição em tempo real dos campos permitidos diretamente na interface.
+- Validação básica dos dados antes do envio.
+- Atualização dos dados via método Apex.
+- Feedback visual em caso de sucesso ou erro na atualização.
+- Possibilidade de iniciar nova busca após edição ou consulta.
+
+---
+
+### 🧩 API Pública (`@api`)
+
+| Propriedade | Tipo     | Descrição                                 |
+|------------|----------|-------------------------------------------|
+| Nenhuma    | —        | O componente não utiliza `@api`.          |
+
+---
+
+### 🔁 Fluxo de Ações
+
+Estado Inicial | Ação | Novo Estado | Botão Exibido  
+-- | -- | -- | --  
+Formulário de busca vazio | Usuário digita o número do caso | Campo preenchido localmente | Search case  
+Número preenchido | Clicar em "Search case" | Chamada ao Apex (`getCasesInfo`) | Search case  
+Busca bem-sucedida | Casos retornados com sucesso | Dados exibidos + botões Edit/New Search | Edit Case, New Search  
+Busca falha | Erro na requisição Apex | Mensagem de erro + sem dados exibidos | Search case  
+Casos exibidos | Clicar em "Edit Case" | Formulário de edição exibido | Salvar, Cancelar  
+Formulário de edição | Campos preenchidos corretamente + clicar "Salvar" | Chamada ao Apex para atualizar o caso | —  
+Campos inválidos | Clicar "Salvar" | Alerta de erro + formulário mantido | Salvar, Cancelar  
+Edição salva com sucesso | Apex atualiza o caso | Mensagem de sucesso + tela limpa | —  
+Clicar "Cancelar" | Cancelamento da edição | Volta à visualização do caso | Edit Case, New Search  
+Clicar "New Search" | Reinicia o processo | Formulário de busca limpo | Search case
+
+---
+
+### 🚫 Limitações Conhecidas
+
+* O componente só funciona com o `CaseNumber`; não é possível buscar por outros campos.
+* Campos editáveis estão fixos no código (sem personalização via `metadata`).
+* Não há suporte a anexos, comentários ou relacionamentos.
+* Requer permissões de leitura e atualização no objeto `Case`.
+
+---
+
+### 📡 Fontes de Dados  
+
+#### Apex:
+```apex
+@AuraEnabled
+public static List<Case> getCasesInfo(String caseNumber) {
+    // Retorna a lista de Cases com base no número informado
+}
+
+@AuraEnabled
+public static void updateCase(Case caseObj) {
+    // Atualiza o registro de Case com os dados informados
+}
+
+
 
 
 
