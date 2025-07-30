@@ -8,6 +8,7 @@ Bem-vindo à Wiki oficial do projeto **System HelpDesk**! Aqui você encontrará
 
 - [viewerSla](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Lightning-Web-Components#🎯-viewersla) — Exibe barra de progresso com tempo restante do SLA.
 - [createCase](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Lightning-Web-Components#🎯-createcase) — Interface para abertura de chamados pelo usuário.
+- [editCase](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Lightning-Web-Components) - Componente para atualização de dados
 
 ---
 
