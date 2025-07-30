@@ -19,7 +19,7 @@ Bem-vindo à Wiki oficial do projeto **System HelpDesk**! Aqui você encontrará
 
 ---
 
-## 🔁 Triggers Apex
+## 🔁 Apex Triggers
 
 - [Triggers do Sistema](https://github.com/mtfreitas-dev/SystemHelpDesk/wiki/Apex-Triggers)
   - `CaseTrigger`, `AccountTrigger`, `ContactTrigger`
