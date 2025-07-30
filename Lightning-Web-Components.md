@@ -1,16 +1,23 @@
-# Lightning Web Components
+### 🧩 Lightning Web Components (LWC)
 
-Neste projeto realizei o desenvolvimento dos seguintes componentes:
+Esta seção documenta os componentes LWC personalizados desenvolvidos para o projeto System HelpDesk. Cada componente possui uma função específica dentro do ciclo de atendimento de chamados (Cases) no sistema.
 
-## Visualizador de SLA
-
-<img width="936" height="296" alt="image" src="https://github.com/user-attachments/assets/3b35cf6a-ac20-4241-b9d2-35beb1f3b06d" />
-
-## Criador de Chamados
-
-<img width="944" height="699" alt="image" src="https://github.com/user-attachments/assets/b07efb19-f857-4719-8332-7d26e5467e7d" />
+## 📊 viewerSla
 
 
-## Editor de Chamados
+🎯 Propósito
+Exibe visualmente o tempo restante de SLA de um chamado por meio de uma barra de progresso dinâmica.
 
-<img width="951" height="275" alt="image" src="https://github.com/user-attachments/assets/3d705656-10e2-4cd7-a69f-24d887a30315" />
+🔧 Funcionalidades
+Barra de progresso que muda de cor conforme o tempo restante:
+
+Verde: SLA dentro do prazo.
+
+Laranja: SLA próximo do vencimento.
+
+Vermelho: SLA vencido.
+
+Calcula dinamicamente o percentual restante de SLA com base no campo personalizado Sla__c.
+
+![Visualizador de SLA](https://prnt.sc/3QPwys1781JD)
+
