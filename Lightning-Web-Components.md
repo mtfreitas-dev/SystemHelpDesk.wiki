@@ -50,7 +50,7 @@ pause = true | Retomar atendimento | pause = false | Pause SLA
 
 #### Wire:
 ```js
-@wire(getRecord, { recordId: '$recordId', fields: [...] })
+@wire(getRecord, { recordId: '$recordId', fields: [...] }){}
 
 
 
